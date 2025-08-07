@@ -1,0 +1,6 @@
+region,origin_coord,destination_coord,datetime,datasource
+Prague,POINT (14.4378 50.0755),POINT (14.4656 50.0596),2018-05-28 09:03:40,funny_car
+Turin,POINT (7.6869 45.0578),POINT (7.6815 45.0607),2018-05-21 02:54:04,baba_car
+Prague,POINT (14.4378 50.0755),POINT (14.4656 50.0596),2018-05-28 10:15:30,quick_car
+Turin,POINT (7.6869 45.0578),POINT (7.6825 45.0617),2018-05-21 08:30:15,fast_car
+Prague,POINT (14.4400 50.0800),POINT (14.4700 50.0600),2018-05-28 14:22:45,cheap_mobile

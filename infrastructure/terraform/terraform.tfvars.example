@@ -1,0 +1,48 @@
+# terraform.tfvars.example
+# Copy this file to terraform.tfvars and customize the values for your environment
+
+# Basic Configuration
+aws_region   = "us-east-1"
+project_name = "trips-pipeline"
+environment  = "development"  # Options: development, staging, production
+
+# Network Configuration
+vpc_cidr               = "10.0.0.0/16"
+public_subnet_cidrs    = ["10.0.1.0/24", "10.0.2.0/24"]
+private_subnet_cidrs   = ["10.0.10.0/24", "10.0.20.0/24"]
+
+# Database Configuration
+rds_instance_class     = "db.r5.large"
+rds_allocated_storage  = 100
+rds_max_allocated_storage = 1000
+backup_retention_period = 7
+db_name               = "trips_db"
+db_username           = "trips_user"
+# IMPORTANT: Change this password!
+db_password           = "YourSecurePassword123!"
+
+# ECS Configuration
+ecs_cpu            = 1024
+ecs_memory         = 2048
+ecs_desired_count  = 2
+ecs_min_capacity   = 1
+ecs_max_capacity   = 10
+
+# Redis Configuration
+redis_node_type       = "cache.r5.large"
+redis_num_cache_nodes = 2
+redis_snapshot_retention_limit = 5
+# IMPORTANT: Change this token!
+redis_auth_token      = "YourSecureRedisToken456!"
+
+# Monitoring Configuration
+enable_monitoring = true
+alarm_email      = "your-email@example.com"
+
+# Optional: SSL/Domain Configuration (uncomment to use)
+# domain_name      = "api.yourdomain.com"
+# route53_zone_id  = "Z123456789"
+
+# Cost Optimization (uncomment to enable)
+# enable_spot_instances = true
+# scheduled_scaling = true
